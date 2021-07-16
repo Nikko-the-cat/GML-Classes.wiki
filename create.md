@@ -5,13 +5,13 @@ When instance created, it will execute constructor (method with name `_construct
 
 ## Syntax
 ```gml
-create(classId, [args0..arg7]);
+create(class_id, [args0..arg7]);
 ```
 
 | Argument | Description | 
 | ------ | ------ |
-| classId | Id of class |
-| arg0..arg7 | arguments of constructor |
+| class_id | The unique class ID |
+| arg0..arg7 | Constructor arguments |
 
 ***
 
@@ -24,6 +24,6 @@ Real (The unique class instance ID)
 ```gml
 my_class_inst = create(cMyClass);
 ```
-The above code will create an instance of class ```cMyClass``` and assign it to ```my_class_inst``` variable.
+The above code will create an instance of class `cMyClass` and assign it to `my_class_inst` variable.
 
 ***
