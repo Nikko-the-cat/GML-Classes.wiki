@@ -32,7 +32,7 @@ class cCar extends cVehicle define
 	}
 }
 ```
-The above code will define class cCar inherited from cVehicle containing method `run`.  
-In `run` method of cCar will be executed parent's `run` method and after that it will do something else.
+The above code will define class `cCar` inherited from `cVehicle` containing method `run`.  
+In `run` method of `cCar` will be executed parent's `run` method and after that it will do something else.
 
 ***
