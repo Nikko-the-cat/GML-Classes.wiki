@@ -23,6 +23,6 @@ Real (The unique class ID)
 var cls = inst_get_class(inst);
 var new_inst = create(cls);
 ```
-The above code will get the class ID from the instance and then create a new instance of the class.
+The above code will get the class ID from the instance and then create a new class instance.
 
 ***
