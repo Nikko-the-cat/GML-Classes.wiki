@@ -24,7 +24,7 @@ Boolean
 ```gml
 if(cast(inst, cVehicle))
 {
-	inst.run();
+	inst.run(100);
 }
 ```
 The above code will check if `inst` is `cVehicle` instance and calls `run` method.
