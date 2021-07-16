@@ -24,6 +24,6 @@ Real (The unique class instance ID)
 ```gml
 my_class_inst = create(cMyClass);
 ```
-The above code will create an instance of class "cMyClass".
+The above code will create an instance of class ```cMyClass``` and assign it to ```my_class_inst``` variable.
 
 ***
