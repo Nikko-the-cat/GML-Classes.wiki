@@ -1,5 +1,5 @@
-With this function you can create an instance of class.
-<br>When instance created, it will execute constructor (method with name `_constructor`).
+With this function you can create an instance of class.  
+When instance created, it will execute constructor (method with name `_constructor`).
 
 ***
 
