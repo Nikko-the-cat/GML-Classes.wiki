@@ -15,7 +15,7 @@ find_class_by_name(class_name)
 ***
 
 ## Returns
-Real (The unique class instance ID.) or `undefined`
+Real (The unique class instance ID) or `undefined`
 
 ***
 
