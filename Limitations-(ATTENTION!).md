@@ -16,8 +16,8 @@ Your class names must contain prefix **c_** or **c**_X_, where _X_ is any upper 
 * c_my_class - :heavy_check_mark:
 * c_MyClass - :heavy_check_mark:
 * cMyClass - :heavy_check_mark:
-* my_class - :x: (not contains special prefix)
-* MyClass - :x: (not contains special prefix)
+* my_class - :x: (does not contain a special prefix)
+* MyClass - :x: (does not contain a special prefix)
 
 If you will not use prefix in class name, then GMLC will not register this class.
 
