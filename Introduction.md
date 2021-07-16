@@ -8,6 +8,7 @@ It is based on structs, but makes them more class-like in use.
 Thanks to "GML-Classes" you can define and use classes like this:  
 _screenshot_
   
+### GML-Classes provides the following features:
 1. Constructor  
 The constructor initializes the object (class instance) at the time of its creation.  
 Here you can initialize data, reserve memory, resources, assign links, etc.  
