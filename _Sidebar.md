@@ -1,7 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/Nikko-the-cat/GML-Classes/wiki)
-* [Definition of class](https://github.com/Nikko-the-cat/GML-Classes/wiki/Definition-of-class)
+* [Introduction](https://github.com/Nikko-the-cat/GML-Classes/wiki/Introduction)
 * [Limitations (ATTENTION!)](https://github.com/Nikko-the-cat/GML-Classes/wiki/Limitations-(ATTENTION!))
 
 **Main Functions**
