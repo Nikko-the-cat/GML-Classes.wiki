@@ -10,7 +10,7 @@ find_class_by_name(class_name)
 
 | Argument | Description | 
 | ------ | ------ |
-| class_name | The class name as a string. |
+| class_name | The class name as a string |
 
 ***
 
