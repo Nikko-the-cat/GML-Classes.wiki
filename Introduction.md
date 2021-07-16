@@ -7,6 +7,7 @@ It is based on structs, but makes them more class-like in use.
 
 Thanks to **GML-Classes** you can define and use classes like this:  
 ![example](https://marketplacecdn.yoyogames.com/images/assets/10050/screenshots/21295_original.png?1626456028)
+[full size](https://marketplacecdn.yoyogames.com/images/assets/10050/screenshots/21295_original.png?1626456028)
   
 ### GML-Classes provides the following features:
 1. Constructor  
