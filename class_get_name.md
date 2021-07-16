@@ -9,7 +9,7 @@ class_get_name(class_id)
 
 | Argument | Description | 
 | ------ | ------ |
-| class_id | The unique class ID. |
+| class_id | The unique class ID |
 
 ***
 
