@@ -5,7 +5,7 @@ But in GML, there is no concept of classes by default.
 To fix that, a special script called **GML-Classes** was created.  
 It is based on structs, but makes them more class-like in use.  
 
-Thanks to "GML-Classes" you can define and use classes like this:  
+Thanks to **GML-Classes** you can define and use classes like this:  
 _screenshot_
   
 ### GML-Classes provides the following features:
