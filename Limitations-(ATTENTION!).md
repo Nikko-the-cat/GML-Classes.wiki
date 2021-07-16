@@ -24,7 +24,7 @@ If you will not use prefix in class name, then GMLC will not register this class
 ***
 
 ## 3. Method argument number.
-Methods of classes can contain no more than 8 arguments.
+Methods cannot receive more than 8 arguments.
 
 ***
 
