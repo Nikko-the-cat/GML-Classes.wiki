@@ -10,8 +10,8 @@ cast(inst, classId)
 
 | Argument | Description | 
 | ------ | ------ |
-| inst | The unique class instance ID. |
-| class_id | The unique class ID. |
+| inst | The unique class instance ID |
+| class_id | The unique class ID |
 
 ***
 
