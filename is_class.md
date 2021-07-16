@@ -9,7 +9,7 @@ is_class(val)
 
 | Argument | Description | 
 | ------ | ------ |
-| val | The value to check. |
+| val | The value to check |
 
 ***
 
