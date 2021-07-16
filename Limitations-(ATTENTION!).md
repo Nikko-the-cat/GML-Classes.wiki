@@ -3,9 +3,9 @@ Because this is not official GML features and particularly based on tricks, it i
 ***
 
 ## 1. Class definition scopes.
-You must define classes only in a global scope.
-<br>You can not define class inside of other class or function.
-<br>If you define your class not in the global scope, it will not be registered.
+You must define classes only in a global scope.  
+You can not define class inside of other class or function.  
+If you define your class not in the global scope, it will not be registered.
 
 ***
 
