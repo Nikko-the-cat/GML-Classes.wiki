@@ -20,8 +20,8 @@ String
 
 ## Example
 ```gml
-var classname = class_get_name(cCar);
-show_debug_message(classname);
+var class_name = class_get_name(cCar);
+show_debug_message(class_name);
 ```
 The above code will show in debug log the name of `cCar` class.
 
