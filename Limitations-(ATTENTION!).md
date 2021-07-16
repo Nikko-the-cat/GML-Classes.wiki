@@ -24,7 +24,7 @@ If you will not use prefix in class name, then GMLC will not register this class
 ***
 
 ## 3. Conflicts between method names and global function names.
-The names of the global functions cannot be the same as the names of the methods from the classes.
+The names of the global functions cannot be the same as the names of the methods from the classes.  
 Maybe some code style rule can help to avoid these conflicts.
 
 ***
