@@ -10,8 +10,8 @@ destroy(inst, [arg0..arg7])
 
 | Argument | Description | 
 | ------ | ------ |
-| inst | Instance of class |
-| arg0..arg7 | arguments of destructor |
+| inst | The unique class instance ID |
+| arg0..arg7 | Destructor arguments |
 
 ***
 
