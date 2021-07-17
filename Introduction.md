@@ -27,4 +27,4 @@ The ability to call the parent methods allows you to get rid of duplication of t
 Thank to it, GMLC finds your classes.
 * register_as_super( <parent_class> );  
 Unfortunately, this line is necessary to make GMLC know about an inheritance.  
-In other way, when you will try call parent's method using super(...), it will not work.
+In other way, when you will try call parent method using super(...), it will not work.
