@@ -22,9 +22,11 @@ For example, break links, free memory, resources, etc.
 3. Calling parent method  
 The ability to call the parent methods allows you to get rid of duplication of the parent code in the overridden methods, which reduces the amount of code and, as a result, makes the code more maintainable and easier to read.  
 
-### A couple of important notes:
+### Important notes:
 * Class names must have a special prefix **c_** or **c**_X_, where _X_ is any upper character.  
 Thank to it, GMLC finds your classes.
 * `register_as_super( <parent_class> );`  
 Unfortunately, this line is necessary to make GMLC know about an inheritance.  
 In other way, when you will try call parent method using `super(...)`, it will not work.
+* It works only in GameMaker Studio v2.3+
+* I also recommend reading about the [Limitations](https://github.com/Nikko-the-cat/GML-Classes/wiki/Limitations-(ATTENTION!))
