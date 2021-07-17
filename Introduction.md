@@ -23,7 +23,7 @@ For example, break links, free memory, resources, etc.
 The ability to call the parent methods allows you to get rid of duplication of the parent code in the overridden methods, which reduces the amount of code and, as a result, makes the code more maintainable and easier to read.  
 
 ### A couple of important notes:
-* Class names must have a special prefix c_ or cX, where X is any upper character. 
+* Class names must have a special prefix c_ or cX, where X is any upper character.  
 Thank to it, GMLC finds your classes.
 * register_as_super( <parent_class> );  
 Unfortunately, this line is necessary to make GMLC know about an inheritance.  
