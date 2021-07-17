@@ -13,6 +13,6 @@
 * [cast](https://github.com/Nikko-the-cat/GML-Classes/wiki/cast)
 * [is_class](https://github.com/Nikko-the-cat/GML-Classes/wiki/is_class)
 * [class_get_name](https://github.com/Nikko-the-cat/GML-Classes/wiki/class_get_name)
-* [class_find](https://github.com/Nikko-the-cat/GML-Classes/wiki/find_class_by_name)
+* [find_class_by_name](https://github.com/Nikko-the-cat/GML-Classes/wiki/find_class_by_name)
 * [inst_get_class](https://github.com/Nikko-the-cat/GML-Classes/wiki/inst_get_class)
 * [inst_get_class_name](https://github.com/Nikko-the-cat/GML-Classes/wiki/inst_get_class_name)
