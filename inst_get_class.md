@@ -4,7 +4,7 @@ With this function you can get class ID of a given class instance.
 
 ## Syntax
 ```gml
-inst_get_class(inst)
+inst_get_class(inst);
 ```
 
 | Argument | Description | 
