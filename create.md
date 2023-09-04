@@ -5,12 +5,12 @@ When instance created, it will execute method named `_constructor`.
 
 ## Syntax
 ```gml
-create(class_id, args...);
+create(classID, args...);
 ```
 
 | Argument | Description | 
 | ------ | ------ |
-| class_id | The unique class ID |
+| classID | The unique class ID |
 | args... | Constructor arguments |
 
 ***
