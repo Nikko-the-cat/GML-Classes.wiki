@@ -1,13 +1,16 @@
+### What is it?
 **GML-Classes** is a script that provides some OOP functionality that allows you to define classes, their constructor and destructor, and call parent methods in overridden methods.  
   
-When writing code, you may need to implement more complex structures, as well as their interaction.  
-If you are familiar with OOP, you might want to use classes because they are well suited for this task.  
-  
-But in GML, there is no concept of classes.  
+### Why does it exist?
+The main reason is convenience, in particular the convenience of calling parent methods.  
+
+When writing code, it may be necessary to implement more complex structures, with several levels of method inheritance.  
+But structures, due to the lack of an easy way to call the parent method, complicate the task.  
+
 To fix that, a special script called **GML-Classes** was created.  
 It is based on structs, but makes them more class-like in use.  
 
-Thanks to **GML-Classes** you can define and use classes like this:  
+Thanks to **GML-Classes** you can do this:  
 ![example](https://marketplacecdn.yoyogames.com/images/assets/10050/screenshots/21295_original.png?1626456028)
 [full size](https://marketplacecdn.yoyogames.com/images/assets/10050/screenshots/21295_original.png?1626456028)
   
