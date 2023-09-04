@@ -4,7 +4,7 @@ This function checks if the supplied value is a class instance.
 
 ## Syntax
 ```gml
-is_class_inst(val)
+is_class_inst(val);
 ```
 
 | Argument | Description | 
