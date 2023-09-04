@@ -11,8 +11,8 @@ To fix that, a special script called **GML-Classes** was created.
 It is based on structs, but makes them more class-like in use.  
 
 Thanks to **GML-Classes** you can do this:  
-![example](https://marketplacecdn.yoyogames.com/images/assets/10050/screenshots/21295_original.png?1626456028)
-[full size](https://marketplacecdn.yoyogames.com/images/assets/10050/screenshots/21295_original.png?1626456028)
+![example](https://marketplacecdn.yoyogames.com/images/assets/10050/screenshots/23804_original.png?1693853993)
+[full size](https://marketplacecdn.yoyogames.com/images/assets/10050/screenshots/23804_original.png?1693853993)
   
 ### GML-Classes provides the following features:
 1. Constructor  
