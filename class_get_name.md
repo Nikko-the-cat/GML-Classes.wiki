@@ -4,7 +4,7 @@ This function returns the class name of a given class.
 
 ## Syntax
 ```gml
-class_get_name(classID)
+class_get_name(classID);
 ```
 
 | Argument | Description | 
