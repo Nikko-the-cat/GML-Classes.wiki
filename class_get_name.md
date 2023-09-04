@@ -1,15 +1,15 @@
-With this function you can get the name of specified class as string.
+This function returns the class name of a given class.
 
 ***
 
 ## Syntax
 ```gml
-class_get_name(class_id)
+class_get_name(classID)
 ```
 
 | Argument | Description | 
 | ------ | ------ |
-| class_id | The unique class ID |
+| classID | The unique class ID |
 
 ***
 
@@ -20,9 +20,9 @@ String
 
 ## Example
 ```gml
-var class_name = class_get_name(cCar);
+var class_name = class_get_name(MyClass);
 show_debug_message(class_name);
 ```
-The above code will show in debug log the name of `cCar` class.
+The above code will show in debug log the name of `MyClass` class.
 
 ***
