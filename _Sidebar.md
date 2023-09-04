@@ -10,7 +10,6 @@
 * [destroy](https://github.com/Nikko-the-cat/GML-Classes/wiki/destroy)
 
 **Other Functions**
-* [cast](https://github.com/Nikko-the-cat/GML-Classes/wiki/cast)
 * [is_class](https://github.com/Nikko-the-cat/GML-Classes/wiki/is_class)
 * [class_get_name](https://github.com/Nikko-the-cat/GML-Classes/wiki/class_get_name)
 * [find_class_by_name](https://github.com/Nikko-the-cat/GML-Classes/wiki/find_class_by_name)
