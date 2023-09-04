@@ -5,7 +5,7 @@ Instance of class will execute method named `_destructor`.
 
 ## Syntax
 ```gml
-destroy(inst, args...)
+destroy(inst, args...);
 ```
 
 | Argument | Description | 
