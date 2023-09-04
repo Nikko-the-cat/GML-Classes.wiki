@@ -4,7 +4,7 @@ This function returns all method names of a given class.
 
 ## Syntax
 ```gml
-class_get_method_names(classID)
+class_get_method_names(classID);
 ```
 
 | Argument | Description | 
