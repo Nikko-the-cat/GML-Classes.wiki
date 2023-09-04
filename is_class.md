@@ -1,4 +1,4 @@
-This function can be used to check and see if a variable is a class (it will return `true`) or not (in which case it will return `false`).
+This function checks if the supplied value is a class.
 
 ***
 
@@ -20,10 +20,9 @@ Boolean
 
 ## Example
 ```gml
-var car_class = cCar;
 if(is_class(car_class))
 {
-	var car_color = make_color_rgb(255, 127, 0)
+	var car_color = make_color_rgb(255, 127, 0);
 	inst = create(car_class, car_color);
 }
 ```
