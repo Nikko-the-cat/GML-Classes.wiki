@@ -8,7 +8,6 @@
 **Main Functions**
 * [create](https://github.com/Nikko-the-cat/GML-Classes/wiki/create)
 * [destroy](https://github.com/Nikko-the-cat/GML-Classes/wiki/destroy)
-* [super](https://github.com/Nikko-the-cat/GML-Classes/wiki/super)
 
 **Other Functions**
 * [cast](https://github.com/Nikko-the-cat/GML-Classes/wiki/cast)
