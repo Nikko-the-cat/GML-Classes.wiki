@@ -4,7 +4,7 @@ This function checks if the supplied value is a class.
 
 ## Syntax
 ```gml
-is_class(val)
+is_class(val);
 ```
 
 | Argument | Description | 
