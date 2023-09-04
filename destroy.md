@@ -1,17 +1,17 @@
-With this function you can destroy an instance of class.  
-Instance of class will execute destructor (method with name `_destructor`).
+With this function you can destroy the class instance.  
+Instance of class will execute method named `_destructor`.
 
 ***
 
 ## Syntax
 ```gml
-destroy(inst, [arg0..arg7])
+destroy(inst, args...)
 ```
 
 | Argument | Description | 
 | ------ | ------ |
-| inst | The unique class instance ID |
-| arg0..arg7 | Destructor arguments |
+| inst | The class instance struct |
+| args... | Destructor arguments |
 
 ***
 
