@@ -5,24 +5,24 @@ If class was not found, it will return `undefined`.
 
 ## Syntax
 ```gml
-find_class_by_name(class_name)
+find_class_by_name(className);
 ```
 
 | Argument | Description | 
 | ------ | ------ |
-| class_name | The class name as a string |
+| className | The class name as a string |
 
 ***
 
 ## Returns
-Real (The unique class instance ID) or `undefined`
+Real (The unique class ID) or `undefined`
 
 ***
 
 ## Example
 ```gml
-var cls = class_find("cCar");
-if(cls!=undefined)
+var cls = find_class_by_name("MyClass");
+if(cls)
 {
 	inst = create(cls);
 }
