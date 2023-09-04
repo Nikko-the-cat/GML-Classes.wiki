@@ -1,5 +1,3 @@
-***v1.0.x (legacy)***
-
 **Wiki**
 
 * [Home](https://github.com/Nikko-the-cat/GML-Classes/wiki)
