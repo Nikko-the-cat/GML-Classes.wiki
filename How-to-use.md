@@ -50,12 +50,12 @@ class MyClass extends MyParentClass define
 	_destructor = function() {
 		// call parent destructor
 		super._destructor();
-		// do something else
 	}
 	
 	doSomething = function(arg0, arg1, arg2) {
 		// call parent method
 		super.doSomething(arg0, arg1, arg2);
+		// do something else
 	}
 }
 ```
