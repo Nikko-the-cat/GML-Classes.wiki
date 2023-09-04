@@ -9,7 +9,7 @@ inst_get_class(inst)
 
 | Argument | Description | 
 | ------ | ------ |
-| inst | The unique class instance ID |
+| inst | The class instance struct |
 
 ***
 
@@ -21,7 +21,7 @@ Real (The unique class ID)
 ## Example
 ```gml
 var cls = inst_get_class(inst);
-var new_inst = create(cls);
+var newInst = create(cls);
 ```
 The above code will get the class ID from the instance and then create a new class instance.
 
