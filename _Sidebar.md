@@ -2,7 +2,6 @@
 
 * [Home](https://github.com/Nikko-the-cat/GML-Classes/wiki)
 * [Introduction](https://github.com/Nikko-the-cat/GML-Classes/wiki/Introduction)
-* [Limitations (ATTENTION!)](https://github.com/Nikko-the-cat/GML-Classes/wiki/Limitations-(ATTENTION!))
 
 **Main Functions**
 * [create](https://github.com/Nikko-the-cat/GML-Classes/wiki/create)
