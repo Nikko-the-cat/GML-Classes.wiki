@@ -22,8 +22,8 @@ The class instance struct.
 
 ## Example
 ```gml
-my_class_inst = create(MyClass);
+inst = create(MyClass);
 ```
-The above code will create an instance of class `MyClass` and assign it to `my_class_inst` variable.
+The above code will create an instance of class `MyClass` and assign it to `inst` variable.
 
 ***
