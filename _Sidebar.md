@@ -1,6 +1,5 @@
 **Wiki**
 * [Home](https://github.com/Nikko-the-cat/GML-Classes/wiki)
-* [Introduction](https://github.com/Nikko-the-cat/GML-Classes/wiki/Introduction)
 * [How to use](https://github.com/Nikko-the-cat/GML-Classes/wiki/How-to-use)
 
 **Functions**
