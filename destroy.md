@@ -22,7 +22,7 @@ N/A
 
 ## Example
 ```gml
-destroy(my_class_inst);
+destroy(inst);
 ```
 The above code will destroy an instance of class.
 
