@@ -3,7 +3,6 @@
 * [Home](https://github.com/Nikko-the-cat/GML-Classes/wiki)
 * [Introduction](https://github.com/Nikko-the-cat/GML-Classes/wiki/Introduction)
 * [Limitations (ATTENTION!)](https://github.com/Nikko-the-cat/GML-Classes/wiki/Limitations-(ATTENTION!))
-* [Singleton](https://github.com/Nikko-the-cat/GML-Classes/wiki/Singleton)
 
 **Main Functions**
 * [create](https://github.com/Nikko-the-cat/GML-Classes/wiki/create)
