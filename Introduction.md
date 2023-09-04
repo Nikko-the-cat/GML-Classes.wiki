@@ -12,12 +12,12 @@ Thanks to **GML-Classes** you can define and use classes like this:
 ### GML-Classes provides the following features:
 1. Constructor  
 The constructor initializes the object (class instance) at the time of its creation.  
-Here you can initialize data, reserve memory, resources, assign links, etc.  
+Here you can initialize data, reserve memory, resources, assign refs, etc.  
   
 2. Destructor  
 The destructor is executed when the object is destroyed.  
 Thanks to it, you can deinitialize the object as you need.  
-For example, break links, free memory, resources, etc.  
+For example, break refs, free memory, resources, etc.  
   
 3. Calling parent method  
 The ability to call the parent methods allows you to get rid of duplication of the parent code in the overridden methods, which reduces the amount of code and, as a result, makes the code more maintainable and easier to read.  
