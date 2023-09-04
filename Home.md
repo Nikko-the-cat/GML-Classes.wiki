@@ -3,7 +3,7 @@
 When writing code, you may need to implement more complex structures, as well as their interaction.  
 If you are familiar with OOP, you might want to use classes because they are well suited for this task.  
   
-But in GML, there is no concept of classes by default.  
+But in GML, there is no concept of classes.  
 To fix that, a special script called **GML-Classes** was created.  
 It is based on structs, but makes them more class-like in use.  
 
