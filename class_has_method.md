@@ -21,13 +21,13 @@ Boolean
 
 ## Example
 ```gml
-if(class_has_method(class, "load"))
+if(class_has_method(MyClass, "load"))
 {
-	var inst = create(class);
+	var inst = create(MyClass);
 	inst.load(file);
 	array_push(customAssets, inst);
 }
 ```
-The above code will check if the `class` has a method named `load`, then create an instance of the class and call that method.
+The above code will check if `MyClass` has a method named `load`, then create an instance of the class and call that method.
 
 ***
