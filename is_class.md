@@ -20,12 +20,12 @@ Boolean
 
 ## Example
 ```gml
-if(is_class(car_class))
+if(is_class(carClass))
 {
-	var car_color = make_color_rgb(255, 127, 0);
-	inst = create(car_class, car_color);
+	var carColor = make_color_rgb(255, 127, 0);
+	inst = create(carClass, carColor);
 }
 ```
-The above code will check if `car_class` is a class, and if the function returns `true`, then it creates the class instance.
+The above code will check if `carClass` is a class, and if the function returns `true`, then it creates the class instance.
 
 ***
