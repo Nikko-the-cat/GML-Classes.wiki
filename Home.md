@@ -1,4 +1,4 @@
-**GML-Classes** is a script which provides some OOP functionality that allows you to define classes, their constructor and destructor, and call parent methods in overridden methods.  
+**GML-Classes** is a script that provides some OOP functionality that allows you to define classes, their constructor and destructor, and call parent methods in overridden methods.  
   
 When writing code, you may need to implement more complex structures, as well as their interaction.  
 If you are familiar with OOP, you might want to use classes because they are well suited for this task.  
