@@ -31,7 +31,7 @@ class MyClass define
 	}
 	
 	_destructor = function() {
-		// release data from memory here
+		// deinitialize here, free memory
 	}
 }
 ```
@@ -64,7 +64,12 @@ class MyClass extends MyParentClass define
 To instantiate a class, you must use the `create` function instead of the `new` keyword as you would for structures, otherwise the class instance structure will not be initialized properly and you will get an error.
 To delete class instance you must use `destroy` function instead of `delete` keyword.
 ```gml
+// instantiate class
 inst = create(MyClass, "Teapot");
+
+// use it
 inst.doSomething();
+
+// don't forget to delete it with the `destroy` function
 destroy(inst);
 ```
