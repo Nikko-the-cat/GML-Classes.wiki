@@ -1,4 +1,4 @@
-This function creates an instance of class and returns it.
+This function creates an instance of class and returns it.  
 When instance created, it will execute method named `_constructor`.
 
 ***
