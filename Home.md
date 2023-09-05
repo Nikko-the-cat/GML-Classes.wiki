@@ -27,4 +27,4 @@ For example, break refs, free memory, resources, etc.
 3. Calling parent method  
 The ability to call the parent methods allows you to get rid of duplication of the parent code in the overridden methods, which reduces the amount of code and, as a result, makes the code more maintainable and easier to read.  
 
-### [How to use](https://github.com/Nikko-the-cat/GML-Classes/wiki/How_to_use)
+### [How to use](https://github.com/Nikko-the-cat/GML-Classes/wiki/How-to-use)
